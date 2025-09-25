@@ -1,0 +1,12 @@
+### Add a flashcard
+POST http://localhost:5000/flashcard
+Content-Type: application/json
+
+{
+  "student_id": "stu001",
+  "question": "What is Newton's Second Law?",
+  "answer": "Force equals mass times acceleration"
+}
+
+### Get mixed subject flashcards
+GET http://localhost:5000/get-subject?student_id=stu001&limit=5
